@@ -1,0 +1,33 @@
+{
+    "b2b": {
+        "B2B_LOGIN": "a.vildanov@k-soft-spb.ru",
+        "B2B_PASSWORD": "Fytank5H",
+        "MAX_PAGES": "5",
+        "WAIT_TIME": "5",
+        "HEADLESS": "True",
+        "DEEPSEEK_API_KEY": "sk-6a41d2f0f97e4ddeaeaac8b208cd9e6b",
+        "DEEPSEEK_API_URL": "https://api.deepseek.com",
+        "AI_MODEL": "deepseek-chat",
+        "USE_DEEPSEEK": "True"
+    },
+    "rostender": {
+        "ROSTENDER_LOGIN": "",
+        "ROSTENDER_PASSWORD": "",
+        "MAX_PAGES": "5",
+        "HEADLESS": "True",
+        "DEEPSEEK_API_KEY": "sk-6a41d2f0f97e4ddeaeaac8b208cd9e6b",
+        "DEEPSEEK_API_URL": "https://api.deepseek.com",
+        "AI_MODEL": "deepseek-chat",
+        "USE_DEEPSEEK": "True"
+    },
+    "tenderpro": {
+        "TENDERPRO_LOGIN": "info@krus-zapad.ru",
+        "TENDERPRO_PASSWORD": "VNVSG9W",
+        "MAX_PAGES": "5",
+        "HEADLESS": "True",
+        "DEEPSEEK_API_KEY": "sk-6a41d2f0f97e4ddeaeaac8b208cd9e6b",
+        "DEEPSEEK_API_URL": "https://api.deepseek.com",
+        "AI_MODEL": "deepseek-chat",
+        "USE_DEEPSEEK": "True"
+    }
+}

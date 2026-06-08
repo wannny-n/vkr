@@ -1,0 +1,29 @@
+{
+    "rostender": {
+        "name": "RosTender",
+        "enabled": true,
+        "parser": "rostender_parse.py",
+        "content_manager": "content_manager.py",
+        "analyzer": "ai_analyzer_rostender.py",
+        "prompts": "default",
+        "priority": 1
+    },
+    "b2b": {
+        "name": "B2B-Energo",
+        "enabled": true,
+        "parser": "b2b_parse.py",
+        "content_manager": null,
+        "analyzer": "ai_analyzer.py",
+        "prompts": "default",
+        "priority": 2
+    },
+    "tenderpro": {
+        "name": "TenderPro",
+        "enabled": true,
+        "parser": "tenderpro_parser.py",
+        "content_manager": null,
+        "analyzer": "ai_analyzer.py",
+        "prompts": "default",
+        "priority": 3
+    }
+}

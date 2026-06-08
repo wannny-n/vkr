@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уведомление о тендерах KRUZ</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .header {
+            background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        .content {
+            padding: 30px;
+        }
+        .tender-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+        .tender-card:hover {
+            border-color: #3b82f6;
+            background-color: #f8fafc;
+        }
+        .tender-title {
+            color: #1e293b;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-decoration: none;
+            display: block;
+        }
+        .tender-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 14px;
+            color: #64748b;
+        }
+        .detail-item b {
+            color: #475569;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .badge-relevant {
+            background-color: #dcfce7;
+            color: #166534;
+        }
+        .ai-comment {
+            background-color: #f1f5f9;
+            border-left: 4px solid #3b82f6;
+            padding: 10px 15px;
+            margin-top: 15px;
+            font-style: italic;
+            font-size: 14px;
+            color: #334155;
+        }
+        .footer {
+            background-color: #f8fafc;
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            border-top: 1px solid #e5e7eb;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        @media (max-width: 600px) {
+            .tender-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>KRUZ Tenders Intelligence</h1>
+            <p>Ежедневный отчет по релевантным тендерам</p>
+        </div>
+        <div class="content">
+            <p>Здравствуйте!</p>
+            <p>Мы нашли новые тендеры, которые могут быть вам интересны. Ниже представлен список наиболее подходящих предложений.</p>
+            
+            <!-- TENDERS_LIST_START -->
+            {{tenders_content}}
+            <!-- TENDERS_LIST_END -->
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="http://localhost:3000" class="btn">Перейти в панель управления</a>
+            </div>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 KRUZ Automation System. Все права защищены.</p>
+            <p>Вы получили это письмо, так как подписаны на уведомления в системе KRUZ.</p>
+        </div>
+    </div>
+</body>
+</html>

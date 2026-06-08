@@ -1,0 +1,324 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+   xmlns:w="urn:schemas-microsoft-com:office:word"
+   xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="ProgId" content="Word.Document">
+<meta name="Generator" content="MsDocGenerator 0.4">
+<meta name="Originator" content="MsDocGenerator 0.4">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--
+/* Style Definitions */
+@page Section1
+   {size: 595.35pt 841.995pt;
+   mso-page-orientation: portrait;
+   margin: 3cm 2.5cm 3cm 2.5cm;
+   mso-header-margin: 36pt;
+   mso-footer-margin: 36pt;
+   mso-paper-source: 0;}
+div.Section1
+  {page: Section1;}
+
+p.normalText, li.normalText, div.normalText{
+   mso-style-parent: "";
+   margin: 0cm;
+   margin-bottom: 6pt;
+   mso-pagination: widow-orphan;
+   font-size: 12pt;
+   font-family: "Arial";
+   mso-fareast-font-family: "Arial";
+}
+
+table.normalTable{
+   mso-style-name: "Tabela com grade";
+   mso-tstyle-rowband-size: 0;
+   mso-tstyle-colband-size: 0;
+   border-collapse: collapse;
+   mso-border-alt: solid windowtext 0.5pt;
+   mso-yfti-tbllook: 480;
+   mso-padding-alt: 0cm 5.4pt 0cm 5.4pt;
+   mso-border-insideh: 0.5pt solid windowtext;
+   mso-border-insidev: 0.5pt solid windowtext;
+   mso-para-margin: 0cm;
+   mso-para-margin-bottom: .0001pt;
+   mso-pagination: widow-orphan;
+   font-size: 12pt;
+   font-family: "Arial";
+}
+table.normalTable td{
+   border: solid windowtext 1.0pt;
+   border-left: none;
+   mso-border-left-alt: solid windowtext .5pt;
+   mso-border-alt: solid windowtext .5pt;
+   padding: 0cm 5.4pt 0cm 5.4pt;
+}
+
+table.tableWithoutGrid{
+   mso-style-name: "Tabela sem grade";
+   mso-tstyle-rowband-size: 0;
+   mso-tstyle-colband-size: 0;
+   border-collapse: collapse;
+   border: none;
+   mso-border-alt: none;
+   mso-yfti-tbllook: 480;
+   mso-padding-alt: 0cm 5.4pt 0cm 5.4pt;
+   mso-border-insideh: 0.5pt solid windowtext;
+   mso-border-insidev: 0.5pt solid windowtext;
+   mso-para-margin: 0cm;
+   mso-para-margin-bottom: .0001pt;
+   mso-pagination: widow-orphan;
+   font-size: 12pt;
+   font-family: "Arial";
+}
+
+
+-->
+</style>
+</head>
+<body lang="PT-BR" style="tab-interval: 35.4pt">
+<div class="Section1">
+<p class="normalText"><!-- RT_CONTENT --><!-- RT_SECTION NAME=MAIN ORDER=1 POSITION=CONTENT LANDSCAPE=0 -->
+<div class="procedureCardSection" data-v-ac534eba data-v-07dfd28d>
+<div class="procedureCardSection__header" data-v-07dfd28d>
+<a id="#common_info_section" name="common_info_section" data-v-07dfd28d></a><h2 class="vTitle" data-v-07dfd28d>Основные сведения</h2>
+</div>
+<div class="procedureCardSection__content" data-v-07dfd28d>
+<div class="procedureCardContent procedureCard__card" data-v-ac534eba data-v-1027e934><div class="procedureCardContent__wrapper" data-v-1027e934><div class="procedureCardContent__container" data-v-1027e934>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Секция ЭТП</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Закупки корпоративных заказчиков</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Номер извещения</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>АП118165</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Наименование закупки</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>1498/КО - Оборудование для электрообогрева для нужд АО "НЗЛ" (26-11624)</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Начальная цена</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="procedureCardDl__price" data-v-4d6c0672>21 807 309.58 ₽</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Валюта процедуры</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="procedureCardDl__price" data-v-4d6c0672>RUB</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Способ закупки</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Конкурентный отбор</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Дата публикации</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672>
+<span class="" data-v-4d6c0672>04.05.2026 08:43</span><span class="vTxt--faint2Weak procedureCardDl__tz" data-v-4d6c0672>Z</span>
+</dd>
+
+</dl>
+
+</div></div></div>
+
+</div>
+</div>
+<div class="procedureCardSection procedureCard__section" data-v-ac534eba data-v-07dfd28d>
+<div class="procedureCardSection__header" data-v-07dfd28d>
+<a id="#organaizer_info_section" name="organaizer_info_section" data-v-07dfd28d></a><h2 class="vTitle" data-v-07dfd28d>Сведения об организаторе</h2>
+</div>
+<div class="procedureCardSection__content" data-v-07dfd28d>
+<div class="procedureCardContent procedureCard__card" data-v-ac534eba data-v-1027e934><div class="procedureCardContent__wrapper" data-v-1027e934><div class="procedureCardContent__container" data-v-1027e934>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Наименование организации</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><a href="/catalog/customers/ooo-predpriyatie-proizvodstvenno-tehnologicheskoy-komplektatsii/" external="true" prefetch="false" target="_self" class="lnk lnk--blue" data-v-4d6c0672>Общество с ограниченной ответственностью «ГЭХ Закупки»</a></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Юридический адрес</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>196006, Российская Федерация, Санкт-Петербург, вн.тер.г.муниципальный округ Московская застава, Ташкентская, д. 3 корп. 3 литера А</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Почтовый адрес</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>200961, Российская Федерация, Санкт-Петербург, ВОХ 305, ВОХ 305</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Адрес электронной почты</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><a href="mailto:aiugaj@geh-zakupki.ru" external="true" prefetch="false" target="_self" class="lnk lnk--blue" data-v-4d6c0672>aiugaj@geh-zakupki.ru</a></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Контактный телефон</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><a href="tel:+7%20495%20646-80-27%20%D0%B4%D0%BE%D0%B1.%20523" external="true" prefetch="false" target="_self" class="lnk lnk--blue" data-v-4d6c0672>+7 495 646-80-27 доб. 523</a></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Факс</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><a href="tel:%7B%7D" external="true" prefetch="false" target="_self" class="lnk lnk--blue" data-v-4d6c0672>{}</a></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Контактное лицо</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Югай Александра Вячеславовна</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Место рассмотрения предложений</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>-</span></dd>
+
+</dl>
+
+</div></div></div>
+
+</div>
+</div>
+<a aria-current="page" href="/procedures/etp/1247511/#" class="router-link-active router-link-exact-active textPromo procedureCard__section" data-v-ac534eba data-v-eade29b3><div class="textPromo__container promo--accentWeak promo--text" data-v-eade29b3>
+<div class="textPromo__top" data-v-eade29b3>
+<picture class="textPromo__icon" data-v-eade29b3><img src="/vesna/promo/lightning_tag_accent.svg" class="textPromo__iconImg" data-v-eade29b3></picture><h3 class="vTitle vTitle--2 textPromo__contentTitle" data-v-eade29b3>Ускоренная аккредитация на ЭТП за час</h3>
+</div>
+<div class="vTxt vTxt--2 textPromo__contentDescription" data-v-eade29b3>
+<div data-v-eade29b3>Воспользуйтесь приоритетной регистрацией на ЭТП, чтобы успеть принять участие в необходимой процедуре </div>
+<div class="textPromo__button" data-v-eade29b3><div class="vBtn square primary" data-v-eade29b3></div></div>
+</div>
+</div>
+</a><div data-v-ac534eba data-v-5f2e74d7></div>
+<div class="procedureCardSection procedureCard__section" data-v-ac534eba data-v-07dfd28d>
+<div class="procedureCardSection__header" data-v-07dfd28d>
+<a id="#documentation_section" name="documentation_section" data-v-07dfd28d></a><h2 class="vTitle" data-v-07dfd28d>Документация</h2>
+</div>
+<div class="procedureCardSection__content" data-v-07dfd28d>
+<div class="procedureCard__card" data-v-ac534eba><div class="procedureCardContent" data-v-ac534eba data-v-1027e934><div class="procedureCardContent__wrapper" data-v-1027e934><div class="procedureCardContent__container" data-v-1027e934>
+<div class="procedureCardDocList procedureCardContent__docsList" data-v-1027e934>
+<div class="procedureDocItem vTxt vTxt--2" data-v-584b8c70>
+<a href="https://etp.gpb.ru/file/get/t/LotDocuments/id/6768456/name/69f85c0cb8eb53.94980877" external="true" prefetch="false" class="procedureDocItem__iconWrapper" data-v-584b8c70></a><div class="procedureDocItem__info" data-v-584b8c70>
+<a href="https://etp.gpb.ru/file/get/t/LotDocuments/id/6768456/name/69f85c0cb8eb53.94980877" external="true" prefetch="false" class="procedureDocItem__title vTxt vTxt--3" data-v-584b8c70>1498КО.zip</a><div class="elipsisTxt elipsisTxt--1 procedureDocItem__titleElipsis vTxt" data-v-584b8c70>
+1498КО.zip
+</div>
+</div>
+<div class="procedureDocItem__date" data-v-584b8c70><div data-v-584b8c70>04.05.2026, 08:42 <span class="vTxt--faint2Weak" data-v-584b8c70>Z</span>
+</div></div>
+<div class="procedureDocItem__hash" data-v-584b8c70>
+ ЭЦП 
+</div>
+<div class="procedureDocItem__load" data-v-584b8c70><a href="https://etp.gpb.ru/file/get/t/LotDocuments/id/6768456/name/69f85c0cb8eb53.94980877" external="true" prefetch="false" class="vBtn square complement2" data-v-584b8c70></a></div>
+</div>
+
+</div>
+
+</div></div></div></div>
+
+</div>
+</div>
+<div class="procedureCardSection procedureCard__section" data-v-ac534eba data-v-07dfd28d>
+<div class="procedureCardSection__header" data-v-07dfd28d>
+<a id="#lots_list_section" name="lots_list_section" data-v-07dfd28d></a><h2 class="vTitle" data-v-07dfd28d>Лоты</h2>
+</div>
+<div class="procedureCardSection__content" data-v-07dfd28d>
+<div class="procedureLotList" data-v-ac534eba data-v-cd7bfae3>
+<div class="n-config-provider checkbox--tab-button collapse--tab-button datepicker--tab-button form--tab-button input--tab-button modal--tab-button popover--tab-button radio--tab-button select--tab-button slider--tab-button spin--tab-button switch--tab-button tabs--tab-button tooltip--tab-button" data-v-cd7bfae3>
+<div class="n-tabs n-tabs--bar-type n-tabs--medium-size n-tabs--top procedureLotList__tabs" style="--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-segment:rgb(247, 247, 250);--n-bar-color:#252324;--n-tab-font-size:14px;--n-tab-text-color:#B3A596;--n-tab-text-color-active:#252324;--n-tab-text-color-disabled:rgba(194, 194, 194, 1);--n-tab-text-color-hover:#252324;--n-pane-text-color:rgb(51, 54, 57);--n-tab-border-color:rgb(239, 239, 245);--n-tab-border-radius:3px;--n-close-size:18px;--n-close-icon-size:14px;--n-close-color-hover:rgba(0, 0, 0, .09);--n-close-color-pressed:rgba(0, 0, 0, .13);--n-close-border-radius:3px;--n-close-icon-color:rgba(102, 102, 102, 1);--n-close-icon-color-hover:rgba(102, 102, 102, 1);--n-close-icon-color-pressed:rgba(102, 102, 102, 1);--n-tab-color:rgb(247, 247, 250);--n-tab-font-weight:400;--n-tab-font-weight-active:400;--n-tab-padding:0;--n-tab-padding-vertical:8px 16px;--n-tab-gap:8px;--n-tab-gap-vertical:8px;--n-pane-padding-left:0;--n-pane-padding-right:0;--n-pane-padding-top:0;--n-pane-padding-bottom:0;--n-font-weight-strong:500;--n-tab-color-segment:#FFF;" data-v-cd7bfae3>
+<div class="n-tabs-nav--bar-type n-tabs-nav--top n-tabs-nav">
+<div class="n-tabs-nav-scroll-wrapper"><div class="v-x-scroll"><div class="n-tabs-nav-scroll-content">
+<div style="" class="n-tabs-wrapper">
+<div class="n-tabs-scroll-padding" style="width:0px;"></div>
+<div class="n-tabs-tab-wrapper"><div data-name="0" class="n-tabs-tab n-tabs-tab--active" style=""><span class="n-tabs-tab__label"><span class="active vTab" data-v-cd7bfae3>Лот 1</span></span></div></div>
+<div class="n-tabs-scroll-padding" style="width:0px;"></div>
+</div>
+<div class="n-tabs-bar"></div>
+</div></div></div>
+
+</div>
+<div class="n-tab-pane" style="" data-v-cd7bfae3></div>
+
+</div>
+
+</div>
+<div class="procedureLotContent procedureLotList__content" data-v-cd7bfae3 data-v-1c5d28bd>
+<div class="procedureLotContent__header" data-v-1c5d28bd><div class="elipsisTxt elipsisTxt--4 procedureLotContent__lotName vTitle" data-v-1c5d28bd>
+1498/КО - Оборудование для электрообогрева для нужд АО "НЗЛ" (26-11624)
+</div></div>
+<div class="procedureCardContent" data-v-1c5d28bd data-v-1027e934><div class="procedureCardContent__wrapper" data-v-1027e934><div class="procedureCardContent__container" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Цена договора и требования к обеспечению</h4>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Начальная цена</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="procedureCardDl__price" data-v-4d6c0672>21 807 309.58 ₽</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Валюта</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="procedureCardDl__price" data-v-4d6c0672>RUB</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Размер обеспечения заявки</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Не установлен</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Возможности превышения НМЦ</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Не установлен</span></dd>
+
+</dl>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Этапы закупочной процедуры</h4>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Текущий статус</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Прием заявок на участие</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Дата и время окончания срока приема заявок</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672>
+<span class="" data-v-4d6c0672>13.05.2026 07:00</span><span class="vTxt--faint2Weak procedureCardDl__tz" data-v-4d6c0672>Z</span><div class="addToCalendar procedureCardDl__calendar" data-v-4d6c0672 data-v-9908d80e></div>
+</dd>
+
+</dl>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Условия договора</h4>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Количество поставляемого товара/объем выполняемых работ/оказываемых услуг</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672>
+<span class="" data-v-4d6c0672>1</span><div class="procedureCardDl__listLink" data-v-4d6c0672><a href="/products/finance/gpb-credit-products/" rel="noopener noreferrer" target="_blank" class="lnk lnk--blue" data-v-4d6c0672>Получить кредит на исполнение контракта</a></div>
+</dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Место поставки товаров/выполнения работ/оказания услуг</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Согласно технического задания.</span></dd>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Условия оплаты и поставки товаров/выполнения работ/оказания услуг</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672>
+<span class="" data-v-4d6c0672>Согласно технического задания и Проекта Договора.</span><div class="procedureCardDl__listLink" data-v-4d6c0672>
+<a href="https://dengi.etpgpb.ru/providerFactoringPage/?c_inn=7733667750&amp;c_kpp=781001001&amp;c_name=%D0%9E%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE+%D1%81+%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9+%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%D1%8E+%C2%AB%D0%93%D0%AD%D0%A5+%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B8%C2%BB&amp;link=%2Fprocedures%2Fetp%2F1247511%2F&amp;utm_campaign=procedure223fzfactoring&amp;utm_medium=referral&amp;utm_source=etpgpb.ru#leads" external="true" prefetch="false" class="lnk lnk--blue" target="_blank" data-v-4d6c0672>Получить финансирование в виде Факторинга (при наличии отсрочки платежей)</a><div class="procedureCardDl__tooltip" data-v-4d6c0672 data-v-7529031e></div>
+</div>
+</dd>
+
+</dl>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Требования к электронной подписи поставщиков</h4>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>Подавать заявки без использования ЭП</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672>
+<span class="" data-v-4d6c0672>Не разрешается</span><div class="procedureCardDl__listLink" data-v-4d6c0672><a href="https://uc-gpb.ru/" external="true" prefetch="false" class="lnk lnk--blue" target="_self" data-v-4d6c0672>Получить электронную подпись</a></div>
+</dd>
+
+</dl>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Заказчики</h4>
+<div class="procedureCardCustomers" data-v-1027e934 data-v-36e0c225><div class="procedureCardCustomers__wrapper" data-v-36e0c225><div class="procedureCardCustomers__container" data-v-36e0c225>
+<div class="procedureCardCustomers__item procedureCardCustomers__item--headItem vTxt vTxt--2 vTxt--faint2Weak" data-v-36e0c225>
+<div class="procedureCardCustomers__itemTd" data-v-36e0c225> Наименование </div>
+<div class="procedureCardCustomers__itemTd" data-v-36e0c225> Адрес местонахождения </div>
+<div class="procedureCardCustomers__itemTd" data-v-36e0c225></div>
+</div>
+<div class="procedureCardCustomers__item vTxt vTxt--2" data-v-36e0c225>
+<div class="procedureCardCustomers__itemTd procedureCardCustomers__itemTd--name" data-v-36e0c225>Акционерное Общество Невский завод</div>
+<div class="procedureCardCustomers__itemTd procedureCardCustomers__itemTd--address" data-v-36e0c225>192029, Российская Федерация, Санкт-Петербург, ВН.ТЕР.Г. МУНИЦИПАЛЬНЫЙ ОКРУГ НЕВСКАЯ ЗАСТАВА, ПР-КТ ОБУХОВСКОЙ ОБОРОНЫ, Д. 51, ЛИТЕРА БТ, ПОМЕЩ. 1-Н</div>
+<div class="procedureCardCustomers__itemTd procedureCardCustomers__itemTd--empty" data-v-36e0c225><a href="/catalog/customers/zao-nevskiy-zavod/" external="true" prefetch="false" class="lnk lnk--blue" data-v-36e0c225> Закупки заказчика </a></div>
+</div>
+
+</div></div></div>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Классификатор ОКПД2</h4>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>27.12.4</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Части электрической распределительной или регулирующей аппаратуры</span></dd>
+
+</dl>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Классификатор ОКВЭД2</h4>
+<dl class="procedureCardDl vTxt vTxt--3 procedureCardContent__valueList" data-v-1027e934 data-v-4d6c0672>
+<dt class="procedureCardDl__value procedureCardDl__value--name" data-v-4d6c0672>27.12</dt>
+<dd class="procedureCardDl__value procedureCardDl__value--desc" data-v-4d6c0672><span class="" data-v-4d6c0672>Производство электрической распределительной и регулирующей аппаратуры</span></dd>
+
+</dl>
+<hr class="procedureCardContent__divider" data-v-1027e934>
+<h4 class="procedureCardContent__title vTitle vTitle--2" data-v-1027e934>Перечень товаров</h4>
+<div class="procedureCardUnitList" data-v-1027e934 data-v-8c2f9828><div class="procedureCardUnitList__wrapper" data-v-8c2f9828><div class="procedureCardUnitList__container" data-v-8c2f9828>
+<div class="procedureCardUnitList__item procedureCardUnitList__item--headItem vTxt vTxt--3 vTxt--faint2Weak" data-v-8c2f9828>
+<div class="procedureCardUnitList__itemTd" data-v-8c2f9828> № п/п </div>
+<div class="procedureCardUnitList__itemTd" data-v-8c2f9828> Наименование позиции </div>
+<div class="procedureCardUnitList__itemTd" data-v-8c2f9828> Количество </div>
+<div class="procedureCardUnitList__itemTd" data-v-8c2f9828> Единица измерения </div>
+</div>
+<div class="procedureCardUnitList__item vTxt vTxt--3" data-v-8c2f9828>
+<div class="procedureCardUnitList__itemTd procedureCardUnitList__itemTd--position" data-v-8c2f9828>1</div>
+<div class="procedureCardUnitList__itemTd procedureCardUnitList__itemTd--name" data-v-8c2f9828>1498/КО - Оборудование для электрообогрева для нужд АО "НЗЛ" (26-11624)</div>
+<div class="procedureCardUnitList__itemTd procedureCardUnitList__itemTd--quantity" data-v-8c2f9828>1</div>
+<div class="procedureCardUnitList__itemTd procedureCardUnitList__itemTd--okei" data-v-8c2f9828>шт</div>
+</div>
+
+</div></div></div>
+
+</div></div></div>
+<div class="active procedureLotContent__expand vTxt vTxt--2 lnk lnk--blue" data-v-1c5d28bd>
+<span data-v-1c5d28bd>Скрыть</span>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+<!-- /RT_SECTION --><!-- /RT_CONTENT --></p>
+</div>
+
+</body>
+</html>

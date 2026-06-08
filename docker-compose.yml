@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: .
+    container_name: kruz-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: always
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: kruz-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: always
