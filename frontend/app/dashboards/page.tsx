@@ -396,59 +396,37 @@ export default function Dashboards() {
             Недостаточно данных с ценами для сравнения
           </div>
         ) : currentCategoryData ? (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="h-[400px] min-h-[400px] w-full">
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={currentCategoryData.items.slice(0, 10)} layout="vertical" margin={{ top: 5, right: 30, left: 20, bottom: 5 }}>
-                  <CartesianGrid strokeDasharray="3 3" opacity={0.1} horizontal={true} vertical={false} />
-                  <XAxis type="number" tick={{fontSize: 10}} />
-                  <YAxis dataKey="source" type="category" tick={{fontSize: 10}} width={60} />
-                  <RechartsTooltip 
-                    contentStyle={{backgroundColor: 'var(--card)', borderColor: 'var(--border)', color: 'var(--foreground)', borderRadius: '12px'}} 
-                    labelStyle={{color: 'var(--sidebar-foreground)'}}
-                    formatter={(value: any) => new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB' }).format(Number(value) || 0)}
-                  />
-                  <Legend />
-                  <Bar dataKey="price" name="Цена" fill="#3b82f6" radius={[0, 4, 4, 0]} barSize={20} />
-                </BarChart>
-              </ResponsiveContainer>
-              <p className="text-xs text-center text-sidebar-foreground mt-4">
-                * Отображено топ-10 самых дорогих тендеров в категории на графике
-              </p>
+          <div className="bg-background rounded-xl border border-border overflow-hidden flex flex-col max-h-[600px]">
+            <div className="bg-accent/5 p-4 border-b border-border font-semibold text-sm flex items-center justify-between">
+              <span>Список тендеров (от дорогих к дешевым)</span>
             </div>
-            
-            <div className="bg-background rounded-xl border border-border overflow-hidden flex flex-col h-[400px] min-h-[400px]">
-              <div className="bg-accent/5 p-3 border-b border-border font-semibold text-sm flex items-center justify-between">
-                <span>Список тендеров (от дорогих к дешевым)</span>
-              </div>
-              <div className="overflow-y-auto flex-1 p-0">
-                <table className="w-full text-left text-sm">
-                  <thead className="bg-background sticky top-0 shadow-sm">
-                    <tr>
-                      <th className="p-3 font-semibold text-sidebar-foreground text-xs uppercase">Название</th>
-                      <th className="p-3 font-semibold text-sidebar-foreground text-xs uppercase text-right">Площадка</th>
-                      <th className="p-3 font-semibold text-sidebar-foreground text-xs uppercase text-right">Цена</th>
+            <div className="overflow-y-auto flex-1 p-0 custom-scrollbar">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-background sticky top-0 shadow-sm z-10">
+                  <tr>
+                    <th className="p-4 font-bold text-sidebar-foreground text-xs uppercase tracking-wider">Название тендера</th>
+                    <th className="p-4 font-bold text-sidebar-foreground text-xs uppercase tracking-wider text-right">Площадка</th>
+                    <th className="p-4 font-bold text-sidebar-foreground text-xs uppercase tracking-wider text-right">Цена (₽)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-border">
+                  {currentCategoryData.items.map((item, idx) => (
+                    <tr key={idx} className="hover:bg-accent/5 transition-colors group">
+                      <td className="p-4 font-medium" title={item.tender_name}>
+                        <a href={item.tender_url} target="_blank" rel="noreferrer" className="text-accent hover:underline leading-relaxed block max-w-[500px]">
+                          {item.tender_name}
+                        </a>
+                      </td>
+                      <td className="p-4 text-sidebar-foreground text-right text-xs font-semibold">
+                        <span className="bg-muted px-2 py-1 rounded-md">{item.source}</span>
+                      </td>
+                      <td className="p-4 text-right font-black text-foreground whitespace-nowrap text-base">
+                        {new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 0 }).format(item.price)}
+                      </td>
                     </tr>
-                  </thead>
-                  <tbody className="divide-y divide-border">
-                    {currentCategoryData.items.map((item, idx) => (
-                      <tr key={idx} className="hover:bg-accent/5 transition-colors">
-                        <td className="p-3 font-medium max-w-[200px] truncate" title={item.tender_name}>
-                          <a href={item.tender_url} target="_blank" rel="noreferrer" className="text-accent hover:underline">
-                            {item.tender_name}
-                          </a>
-                        </td>
-                        <td className="p-3 text-sidebar-foreground text-right text-xs">
-                          {item.source}
-                        </td>
-                        <td className="p-3 text-right font-bold text-foreground whitespace-nowrap">
-                          {new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 0 }).format(item.price)}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         ) : null}

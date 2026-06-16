@@ -4,7 +4,7 @@
         "enabled": true,
         "parser": "rostender_parse.py",
         "content_manager": "content_manager.py",
-        "analyzer": "ai_analyzer_rostender.py",
+        "analyzer": null,
         "prompts": "default",
         "priority": 1
     },
@@ -13,7 +13,7 @@
         "enabled": true,
         "parser": "b2b_parse.py",
         "content_manager": null,
-        "analyzer": "ai_analyzer.py",
+        "analyzer": null,
         "prompts": "default",
         "priority": 2
     },
@@ -22,7 +22,7 @@
         "enabled": true,
         "parser": "tenderpro_parser.py",
         "content_manager": null,
-        "analyzer": "ai_analyzer.py",
+        "analyzer": null,
         "prompts": "default",
         "priority": 3
     }

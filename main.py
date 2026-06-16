@@ -12,6 +12,9 @@ import pandas as pd
 import sqlite3
 from typing import Dict, Any
 from dotenv import load_dotenv
+import smtplib
+from email.mime.text import MIMEText
+from email.mime.multipart import MIMEMultipart
 
 load_dotenv()
 
@@ -188,7 +191,37 @@ async def send_verification_code(data: EmailRequest, current_user: dict = Depend
     
     code = str(random.randint(100000, 999999))
     verification_codes[email] = code
-    print(f"[{datetime.now()}] MOCK EMAIL: Код подтверждения для {email} - {code}")
+    
+    try:
+        smtp_server = os.getenv("SMTP_SERVER")
+        smtp_port = int(os.getenv("SMTP_PORT", 587))
+        smtp_user = os.getenv("SMTP_USER")
+        smtp_password = os.getenv("SMTP_PASSWORD")
+        smtp_from = os.getenv("SMTP_FROM", smtp_user)
+        
+        msg = MIMEMultipart()
+        msg['From'] = smtp_from
+        msg['To'] = email
+        msg['Subject'] = "Код подтверждения KRUZ"
+        
+        html = f"<h3>Ваш код подтверждения: <b>{code}</b></h3><p>Введите его в системе, чтобы подтвердить Email.</p>"
+        msg.attach(MIMEText(html, 'html'))
+        
+        if smtp_port == 465:
+            server = smtplib.SMTP_SSL(smtp_server, smtp_port)
+        else:
+            server = smtplib.SMTP(smtp_server, smtp_port)
+            server.starttls()
+            
+        with server:
+            server.login(smtp_user, smtp_password)
+            server.send_message(msg)
+            
+        print(f"[{datetime.now()}] SUCCESS EMAIL: Код подтверждения отправлен на {email}")
+    except Exception as e:
+        print(f"[{datetime.now()}] ERROR EMAIL: Ошибка при отправке на {email} - {e}")
+        raise HTTPException(status_code=500, detail="Ошибка при отправке почты. Проверьте настройки SMTP в .env")
+
     return {"message": "Код отправлен на вашу почту"}
 
 @app.post("/api/auth/verify-code")
@@ -316,6 +349,34 @@ async def get_sources():
 async def update_sources(data: Dict[str, Any]):
     with open("config/sources_config.json", "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, indent=4)
     return {"message": "ОК"}
+
+@app.get("/api/admin/logs/{source}", dependencies=[Depends(require_admin)])
+async def get_source_logs(source: str):
+    log_map = {
+        "rostender": "logs/krus_scheduler.log", # Основной лог содержит вывод подпроцессов
+        "b2b": "logs/krus_scheduler.log",
+        "tenderpro": "logs/krus_scheduler.log",
+        "local_ai": "logs/local_ai.log",
+        "system": "logs/krus_scheduler.log"
+    }
+    
+    log_file = log_map.get(source)
+    if not log_file or not os.path.exists(log_file):
+        return {"logs": "Лог-файл еще не создан или пуст."}
+    
+    try:
+        # Читаем последние 200 строк
+        with open(log_file, "r", encoding="utf-8") as f:
+            lines = f.readlines()
+            # Если это b2b/rostender/tenderpro, фильтруем по тегу в krus_scheduler.log
+            if source in ["rostender", "b2b", "tenderpro"]:
+                tag = source.upper() + "_PROCESS"
+                filtered = [line for line in lines if tag in line]
+                return {"logs": "".join(filtered[-150:])}
+            
+            return {"logs": "".join(lines[-150:])}
+    except Exception as e:
+        return {"logs": f"Ошибка чтения логов: {e}"}
 
 @app.get("/api/admin/parsers-env", dependencies=[Depends(require_admin)])
 async def get_parsers_env():

@@ -427,10 +427,19 @@ class TenderParser:
             # Вводим флаг для отслеживания первого поиска
             is_first_search = True
 
-            for keyword in KEYWORDS:
+            # Если слов нет, работаем без них (общий поиск)
+            keywords_to_process = KEYWORDS if KEYWORDS else [""]
+
+            for keyword in keywords_to_process:
                 try:
+                    if keyword:
+                        logger.info(f"--- Настройка поиска для ключевого слова: '{keyword}' ---")
+                    else:
+                        logger.info("--- Работа без ключевых слов (общий поиск) ---")
+                        self.page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
+
                     # Для всех поисков, кроме первого, сбрасываем фильтры
-                    if not is_first_search:
+                    if not is_first_search and keyword:
                         logger.info(f"\n--- Сброс фильтров перед поиском по слову '{keyword}' ---")
 
                         # Ищем кнопку/ссылку сброса

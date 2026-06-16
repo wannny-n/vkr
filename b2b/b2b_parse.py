@@ -418,12 +418,17 @@ async def parse_b2b_energo_tenders(source_name: str = "B2B") -> Dict:
             logger.info("ЭТАП 0: Авторизация")
             await perform_login(page, context, config)
 
-            logger.info("ЭТАП 1: Поиск по заданным ключевым словам")
-            # <<<--- Цикл теперь итерируется по новому списку HARDCODED_KEYWORDS
-            for keyword_index, keyword in enumerate(HARDCODED_KEYWORDS, 1):
-                # <<<--- Логирование изменено для отражения поиска по одному слову
-                logger.info(
-                    f"--- Обрабатываем ключевое слово {keyword_index}/{len(HARDCODED_KEYWORDS)}: '{keyword}' ---")
+            logger.info("ЭТАП 1: Поиск по ключевым словам")
+            
+            # Если слов нет, работаем без них (общий поиск)
+            keywords_to_process = HARDCODED_KEYWORDS if HARDCODED_KEYWORDS else [""]
+            
+            for keyword_index, keyword in enumerate(keywords_to_process, 1):
+                if keyword:
+                    logger.info(f"--- Обрабатываем ключевое слово {keyword_index}/{len(keywords_to_process)}: '{keyword}' ---")
+                else:
+                    logger.info("--- Работа без ключевых слов (общий поиск) ---")
+                
                 await page.goto(config['BASE_URL'], wait_until="domcontentloaded")
                 await check_and_close_modals(page, "на базовой странице")
 

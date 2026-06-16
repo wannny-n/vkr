@@ -5,6 +5,9 @@ from typing import Set, List, Dict, Any
 from datetime import datetime, timedelta
 import traceback
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Путь к файлу базы данных SQLite
 # Получаем путь к папке KRUZ, даже если запускаем из tgbot
@@ -584,6 +587,38 @@ def get_tenders_by_custom_range(start_date: str, end_date: str) -> pd.DataFrame:
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
+from jinja2 import Template
+
+def format_tender_html(tender):
+    """Форматирует один тендер в HTML блок."""
+    badge_class = "badge-relevant" if tender.get('is_relevant') else ""
+    badge_text = "РЕКОМЕНДОВАНО" if tender.get('is_relevant') else "НОВЫЙ"
+    
+    price = f"{tender.get('tender_price')} {tender.get('price_currency')}" if tender.get('tender_price') else "Не указана"
+    
+    html = f"""
+    <div class="tender-card">
+        <span class="badge {badge_class}">{badge_text}</span>
+        <a href="{tender.get('tender_url')}" class="tender-title">{tender.get('tender_name')}</a>
+        <div class="tender-details">
+            <div class="detail-item"><b>ID:</b> {tender.get('tender_id', 'Н/Д')}</div>
+            <div class="detail-item"><b>Источник:</b> {tender.get('source', 'Н/Д')}</div>
+            <div class="detail-item"><b>Цена:</b> {price}</div>
+            <div class="detail-item"><b>Заказчик:</b> {tender.get('customer', 'Н/Д')}</div>
+            <div class="detail-item"><b>Регион:</b> {tender.get('region', 'Н/Д')}</div>
+            <div class="detail-item"><b>Ключевые слова:</b> {tender.get('found_keywords', 'Н/Д')}</div>
+        </div>
+    """
+    
+    if tender.get('ai_comment'):
+        html += f"""
+        <div class="ai-comment">
+            <b>Анализ ИИ:</b> {tender.get('ai_comment')}
+        </div>
+        """
+        
+    html += "</div>"
+    return html
 
 def send_email_notifications():
     """Рассылает email-уведомления о новых релевантных тендерах."""
@@ -612,41 +647,42 @@ def send_email_notifications():
         if not all([smtp_server, smtp_user, smtp_password]):
             logger.error("Email SMTP настройки не заданы в .env")
             return
+            
+        tenders_html = "".join([format_tender_html(t) for t in tenders])
+        
+        template_path = os.path.join(BASE_DIR, "tender_email_template.html")
+        try:
+            with open(template_path, 'r', encoding='utf-8') as f:
+                template_str = f.read()
+            template = Template(template_str)
+            final_html = template.render(tenders_content=tenders_html)
+        except Exception as e:
+            logger.error(f"Ошибка при загрузке шаблона письма: {e}")
+            return
 
-        with smtplib.SMTP(smtp_server, smtp_port) as server:
+        if smtp_port == 465:
+            server = smtplib.SMTP_SSL(smtp_server, smtp_port)
+        else:
+            server = smtplib.SMTP(smtp_server, smtp_port)
             server.starttls()
+            
+        with server:
             server.login(smtp_user, smtp_password)
 
-            for tender in tenders:
-                subject = f"🔔 Новый тендер: {tender.get('tender_name')[:50]}..."
-                
-                # Формируем тело письма (аналог формата ТГ бота)
-                body = f"""
-                <h2>🔔 Новый релевантный тендер</h2>
-                <p>📝 <b>Название:</b> {tender.get('tender_name')}</p>
-                <p>🆔 <b>Номер процедуры:</b> {tender.get('tender_id', 'Н/Д')}</p>
-                <p>💰 <b>Цена:</b> {tender.get('tender_price', 'Не указана')} RUB</p>
-                <p>🏢 <b>Заказчик:</b> {tender.get('customer', 'Н/Д')}</p>
-                <p>📊 <b>Источник:</b> {tender.get('source', 'Н/Д')}</p>
-                <p>🔍 <b>Ключевые слова:</b> {tender.get('found_keywords', 'Н/Д')}</p>
-                <p>🤖 <b>Решение ИИ:</b> {tender.get('ai_comment', 'Н/Д')}</p>
-                <p>🔗 <b>Ссылка:</b> <a href="{tender.get('tender_url')}">{tender.get('tender_url')}</a></p>
-                <hr>
-                <p><small>Вы получили это письмо, так как подписаны на уведомления KRUZ Tenders.</small></p>
-                """
+            subject = f"Отчет KRUZ: {len(tenders)} новых тендеров ({datetime.now().strftime('%d.%m.%Y')})"
 
-                for user_name, user_email in users:
-                    msg = MIMEMultipart()
-                    msg['From'] = smtp_from
-                    msg['To'] = user_email
-                    msg['Subject'] = subject
-                    msg.attach(MIMEText(body, 'html'))
-                    
-                    try:
-                        server.send_message(msg)
-                        logger.info(f"Email отправлен {user_email} для тендера {tender.get('id')}")
-                    except Exception as e:
-                        logger.error(f"Ошибка отправки email для {user_email}: {e}")
+            for user_name, user_email in users:
+                msg = MIMEMultipart()
+                msg['From'] = smtp_from
+                msg['To'] = user_email
+                msg['Subject'] = subject
+                msg.attach(MIMEText(final_html, 'html'))
+                
+                try:
+                    server.send_message(msg)
+                    logger.info(f"Email отправлен {user_email} (в письме {len(tenders)} тендеров)")
+                except Exception as e:
+                    logger.error(f"Ошибка отправки email для {user_email}: {e}")
 
         # Помечаем тендеры как отправленные (в БД используется sent_to_telegram, 
         # но мы переиспользуем это поле для общих уведомлений)

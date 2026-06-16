@@ -54,27 +54,7 @@
         "value": "1748432569756104999",
         "domain": ".b2b-energo.ru",
         "path": "/",
-        "expires": 1796150950,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "_ym_d",
-        "value": "1764614951",
-        "domain": ".b2b-energo.ru",
-        "path": "/",
-        "expires": 1796150950,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "ymex",
-        "value": "2063792569.yrts.1748432569",
-        "domain": ".yandex.ru",
-        "path": "/",
-        "expires": 1779968569,
+        "expires": 1813051899,
         "httpOnly": false,
         "secure": true,
         "sameSite": "None"
@@ -104,7 +84,7 @@
         "value": "u/vaPJfYmDv029RRbTYt1ZkJGjoEyaHZM4ZMk8oPRPo6EUvmKb3lQmMlBRrCJ7X+08QH0gzi/XiDvP2fpSwnanB3yvM=",
         "domain": ".yandex.com",
         "path": "/",
-        "expires": 1813751558.784859,
+        "expires": 1816166589.000899,
         "httpOnly": false,
         "secure": true,
         "sameSite": "None"
@@ -114,7 +94,7 @@
         "value": "9171772911748432569",
         "domain": ".yandex.com",
         "path": "/",
-        "expires": 1813751558.784832,
+        "expires": 1816166589.000876,
         "httpOnly": false,
         "secure": true,
         "sameSite": "None"
@@ -124,7 +104,7 @@
         "value": "9171772911748432569",
         "domain": ".yandex.com",
         "path": "/",
-        "expires": 1813751558.784739,
+        "expires": 1816166589.00081,
         "httpOnly": false,
         "secure": true,
         "sameSite": "None"
@@ -144,17 +124,7 @@
         "value": "1",
         "domain": ".yandex.com",
         "path": "/",
-        "expires": 1803430897,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "yashr",
-        "value": "3027163271748432569",
-        "domain": ".yandex.ru",
-        "path": "/",
-        "expires": 1779968568.882054,
+        "expires": 1813051899,
         "httpOnly": true,
         "secure": true,
         "sameSite": "None"
@@ -184,7 +154,7 @@
         "value": "1",
         "domain": "www.b2b-energo.ru",
         "path": "/",
-        "expires": 1810727564.348062,
+        "expires": 1813142595.076046,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -240,16 +210,6 @@
         "sameSite": "None"
     },
     {
-        "name": "spsc",
-        "value": "1779191553314_b4e93d14462dba5540bde3ecc9522fee_dvH20WTd6MaRy2daMQ5N8fq99m49wk7l7Sc3yQPW6BkZ",
-        "domain": "www.b2b-energo.ru",
-        "path": "/",
-        "expires": 1813751553.42113,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
         "name": "clrs",
         "value": "F7l1i4YYK9XtbMAAoWW1xKuXxBh3M6XIQm57rYE4",
         "domain": "www.b2b-energo.ru",
@@ -260,72 +220,12 @@
         "sameSite": "None"
     },
     {
-        "name": "vc",
-        "value": "1779187834",
-        "domain": "www.b2b-center.ru",
-        "path": "/",
-        "expires": 1779277954.645528,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
         "name": "ssrs",
         "value": "tPsVmFcDD7fhmUamMQvx4rhkFi7Rm80LSBiPv88j",
         "domain": "www.b2b-center.ru",
         "path": "/",
         "expires": 1810727554.645543,
         "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "vc",
-        "value": "1779191554",
-        "domain": "www.b2b-energo.ru",
-        "path": "/",
-        "expires": 1779277954.797273,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "bh",
-        "value": "EigiTm90OkEtQnJhbmQiO3Y9IjI0IiwgIkNocm9taXVtIjt2PSIxMzQiGgN4NjQiDTEzMy4wLjY5NDMuMTYqAj8wOgkiV2luZG93cyJCBDEwLjBKAjY0UjciQ2hyb21pdW0iO3Y9IjEzMy4wLjY5NDMuMTYiLCJOb3QoQTpCcmFuZCI7dj0iOTkuMC4wLjAiYISesdAGah7cyuH/CJLYobEDn8/h6gP7+vDnDev//fYP+5HPhwg=",
-        "domain": ".yandex.ru",
-        "path": "/",
-        "expires": 1813751557.067938,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "sync_cookie_csrf",
-        "value": "2352606990fake",
-        "domain": ".mc.yandex.com",
-        "path": "/",
-        "expires": 1779192158,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "_ym_isad",
-        "value": "2",
-        "domain": ".b2b-energo.ru",
-        "path": "/",
-        "expires": 1779263558,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "sync_cookie_csrf",
-        "value": "619858138fake",
-        "domain": ".mc.yandex.ru",
-        "path": "/",
-        "expires": 1779192158,
-        "httpOnly": false,
         "secure": true,
         "sameSite": "None"
     },
@@ -340,66 +240,6 @@
         "sameSite": "Lax"
     },
     {
-        "name": "yp",
-        "value": "1779277958.yu.9171772911748432569",
-        "domain": ".yandex.com",
-        "path": "/",
-        "expires": 1813751558.784884,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "ymex",
-        "value": "1781783558.oyu.9171772911748432569#1799791881.yrts.1768255881",
-        "domain": ".yandex.com",
-        "path": "/",
-        "expires": 1810727558,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "sync_cookie_ok",
-        "value": "synced",
-        "domain": ".mc.yandex.com",
-        "path": "/",
-        "expires": 1779277958,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "receive-cookie-deprecation",
-        "value": "1",
-        "domain": ".yandex.com",
-        "path": "/",
-        "expires": 1810727558,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "_ym_visorc",
-        "value": "b",
-        "domain": ".b2b-energo.ru",
-        "path": "/",
-        "expires": 1779193358,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "bh",
-        "value": "EigiTm90OkEtQnJhbmQiO3Y9IjI0IiwgIkNocm9taXVtIjt2PSIxMzQiGgN4NjQiDTEzNC4wLjY5OTguMzUqAj8wOgkiV2luZG93cyJCBDEwLjBKAjY0UjciTm90OkEtQnJhbmQiO3Y9IjI0LjAuMC4wIiwiQ2hyb21pdW0iO3Y9IjEzNC4wLjY5OTguMzUiYIaesdAGah7cyuH/CJLYobEDn8/h6gP7+vDnDev//fYP+5HPhwg=",
-        "domain": ".yandex.com",
-        "path": "/",
-        "expires": 1813751558,
-        "httpOnly": false,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
         "name": "VID",
         "value": "0LXm3O2eARfG1eDlQw002MPh",
         "domain": ".yadro.ru",
@@ -410,11 +250,141 @@
         "sameSite": "None"
     },
     {
-        "name": "brief_state",
-        "value": "E%B9%80X%9EY%CF%93%B5A%06C%F1%9B%E9.%AA%A7%AC%E6%3C%EF%E3Q%F8%F2%D7u%0E%CB%FD-",
+        "name": "_ym_d",
+        "value": "1781515899",
+        "domain": ".b2b-energo.ru",
+        "path": "/",
+        "expires": 1813051899,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "spsc",
+        "value": "1781606584829_f3aaa29b949b228571d850c971838ab3_fqAvI2VHMI4Ah4iqgyVlZyAuWMgl9NCU5JhiMLQf7ZAZ",
         "domain": "www.b2b-energo.ru",
         "path": "/",
-        "expires": 1813751563.478841,
+        "expires": 1816166585.657541,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "bh",
+        "value": "EkIiQ2hyb21pdW0iO3Y9IjEzNCIsICJOb3Q6QS1CcmFuZCI7dj0iMjQiLCAiSGVhZGxlc3NDaHJvbWUiO3Y9IjEzNCIaA3g2NCINMTMzLjAuNjk0My4xNioCPzA6CSJXaW5kb3dzIkIEMTAuMEoCNjRSNyJDaHJvbWl1bSI7dj0iMTMzLjAuNjk0My4xNiIsIk5vdChBOkJyYW5kIjt2PSI5OS4wLjAuMCJgu9HE0QZqHtzK4f8IktihsQOfz+HqA/v68OcN6//99g/7kc+HCA==",
+        "domain": ".yandex.ru",
+        "path": "/",
+        "expires": 1816166588.234679,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "sync_cookie_csrf",
+        "value": "3843360201fake",
+        "domain": ".mc.yandex.com",
+        "path": "/",
+        "expires": 1781607187,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "sync_cookie_csrf",
+        "value": "2813321745fake",
+        "domain": ".mc.yandex.ru",
+        "path": "/",
+        "expires": 1781607188,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "yp",
+        "value": "1781692988.yu.9171772911748432569",
+        "domain": ".yandex.com",
+        "path": "/",
+        "expires": 1816166589.000923,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "ymex",
+        "value": "1784198588.oyu.9171772911748432569#1799791881.yrts.1768255881",
+        "domain": ".yandex.com",
+        "path": "/",
+        "expires": 1813142588,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "sync_cookie_ok",
+        "value": "synced",
+        "domain": ".mc.yandex.com",
+        "path": "/",
+        "expires": 1781692988,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "receive-cookie-deprecation",
+        "value": "1",
+        "domain": ".yandex.com",
+        "path": "/",
+        "expires": 1813142588,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_ym_visorc",
+        "value": "b",
+        "domain": ".b2b-energo.ru",
+        "path": "/",
+        "expires": 1781608389,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "bh",
+        "value": "EkIiQ2hyb21pdW0iO3Y9IjEzNCIsICJOb3Q6QS1CcmFuZCI7dj0iMjQiLCAiSGVhZGxlc3NDaHJvbWUiO3Y9IjEzNCIaA3g2NCINMTM0LjAuNjk5OC4zNSoCPzA6CSJXaW5kb3dzIkIEMTAuMEoCNjRSWiJDaHJvbWl1bSI7dj0iMTM0LjAuNjk5OC4zNSIsIk5vdDpBLUJyYW5kIjt2PSIyNC4wLjAuMCIsIkhlYWRsZXNzQ2hyb21lIjt2PSIxMzQuMC42OTk4LjM1ImC80cTRBmoe3Mrh/wiS2KGxA5/P4eoD+/rw5w3r//32D/uRz4cI",
+        "domain": ".yandex.com",
+        "path": "/",
+        "expires": 1816166588,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_ym_isad",
+        "value": "2",
+        "domain": ".b2b-energo.ru",
+        "path": "/",
+        "expires": 1781678589,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "vc",
+        "value": "1781606589",
+        "domain": "www.b2b-energo.ru",
+        "path": "/",
+        "expires": 1781692989.881663,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "brief_state",
+        "value": "%DC%BA%E7%7D%1AE%D9%CE%F1%91b%17ru55%D7%AAL%98%EA%00%D3%25%A1%8E%02%E1%22%3DIR",
+        "domain": "www.b2b-energo.ru",
+        "path": "/",
+        "expires": 1816166594.228001,
         "httpOnly": true,
         "secure": false,
         "sameSite": "Lax"
@@ -434,7 +404,7 @@
         "value": "1",
         "domain": "www.b2b-energo.ru",
         "path": "/",
-        "expires": 1810727563.660186,
+        "expires": 1813142594.535337,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -444,7 +414,7 @@
         "value": "1",
         "domain": "www.b2b-energo.ru",
         "path": "/",
-        "expires": 1779195164.348156,
+        "expires": 1781610195.076198,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"

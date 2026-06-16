@@ -349,9 +349,15 @@ def run_automated_search():
                 "НАЗВАНИЮ ТОВАРА": (KEYWORDS_FOR_GOODS_NAME, "#good_name_id")
             }
             clear_all_button = page.locator('button.cleanFilterBtn:has-text("Очистить")')
-            for search_name, (keywords, input_selector) in search_types.items():
+            for search_name, (keywords_list, input_selector) in search_types.items():
                 logging.info(f"\n--- Этап: Поиск по {search_name} ---")
-                for keyword in keywords:
+                
+                # Если список слов пуст, пропускаем этот тип поиска (так как он требует ввода в инпут)
+                if not keywords_list:
+                    logging.info(f"Список ключевых слов для '{search_name}' пуст.")
+                    continue
+
+                for keyword in keywords_list:
                     logging.info(f"\n[ Поиск: '{keyword}' ]")
                     page.locator(input_selector).click()
                     page.locator(input_selector).fill(keyword)

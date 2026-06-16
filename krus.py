@@ -20,7 +20,7 @@ from db_manager import (
     get_daily_tenders,
     get_daily_relevant_tenders
 )
-from prompt_improver import improve_prompts
+from local_ai_analyzer import run_local_analysis
 
 # Путь к файлу промптов относительно корневой директории
 DB_PATH = os.path.join(os.path.dirname(__file__), 'config', 'bot_database.db')
@@ -425,15 +425,13 @@ def hourly_processing_job(source_filter: List[str] = None):
 
     logger.info("=== Обработка источников завершена ===")
 
-    # Улучшение промптов только если обработаны все источники
-    if not source_filter:
-        try:
-            logger.info("Запуск процесса улучшения промптов...")
-            if improve_prompts():
-                PROMPT_TEMPLATES = load_prompts()
-                logger.info("Промпты обновлены после улучшения")
-        except Exception as e:
-            logger.error(f"Ошибка при улучшении промптов: {e}")
+    # ЗАПУСК ЛОКАЛЬНОЙ МОДЕЛИ V4 ДЛЯ ВСЕХ НОВЫХ ТЕНДЕРОВ
+    try:
+        logger.info("Запуск локальной нейросети (V4) для анализа тендеров...")
+        run_local_analysis()
+        logger.info("✅ Все новые тендеры проанализированы локально.")
+    except Exception as e:
+        logger.error(f"Ошибка при локальном анализе: {e}")
 
 
 def sequential_processing_job(source_filter: List[str] = None):
@@ -608,18 +606,19 @@ def manual_run(sources: List[str] = None, sequential: bool = False):
     load_source_config()
     setup_directories()
 
-    # Проверяем наличие промптов в БД
-    initial_prompts = load_prompts()
-    if not initial_prompts:
-        logger.error("Промпты не найдены в БД. Убедитесь, что БД инициализирована и содержит промпты.")
-        return
-
     create_table_if_not_exists()
 
     if sequential:
         sequential_processing_job(sources)
     else:
         hourly_processing_job(sources)
+
+    # ЗАПУСК ЛОКАЛЬНОЙ МОДЕЛИ V4
+    try:
+        logger.info("Запуск локальной нейросети (V4) для анализа тендеров...")
+        run_local_analysis()
+    except Exception as e:
+        logger.error(f"Ошибка при локальном анализе: {e}")
 
     today = datetime.now()
     create_daily_report(today)
@@ -636,12 +635,6 @@ def run_single_source(source_name: str, loop_interval: int = 3600):
     load_source_config()
     setup_directories()
 
-    # Проверяем наличие промптов в БД
-    initial_prompts = load_prompts()
-    if not initial_prompts:
-        logger.error("Промпты не найдены в БД. Убедитесь, что БД инициализирована и содержит промпты.")
-        return
-
     create_table_if_not_exists()
 
     # Получаем конфигурацию источника
@@ -652,40 +645,23 @@ def run_single_source(source_name: str, loop_interval: int = 3600):
 
     source_path, config = list(sources_to_process.items())[0]
     logger.info(f"Источник {config['name']} будет обрабатываться каждые {loop_interval} секунд")
-    logger.info("После каждой обработки будет запускаться улучшение промптов")
     logger.info("Для остановки нажмите Ctrl+C")
 
     try:
         while True:
             logger.info(f"=== Начинаем обработку источника: {config['name']} ===")
 
-            # Перезагружаем промпты перед каждой обработкой
-            global PROMPT_TEMPLATES
-            new_prompts = reload_prompts()
-            if new_prompts:
-                PROMPT_TEMPLATES = new_prompts
-                logger.info("✅ Промпты успешно обновлены")
-            else:
-                if PROMPT_TEMPLATES is None:
-                    PROMPT_TEMPLATES = load_prompts()
-                logger.warning("⚠️ Используются предыдущие промпты")
-
             # Обрабатываем источник
             process_source(source_path, config)
             logger.info(f"=== Обработка источника {config['name']} завершена ===")
 
-            # ДОБАВЛЕНО: Запуск улучшения промптов после обработки источника
+            # ЗАПУСК ЛОКАЛЬНОЙ МОДЕЛИ V4
             try:
-                logger.info("Запуск процесса улучшения промптов...")
-                if improve_prompts():
-                    # Перезагружаем промпты после улучшения
-                    PROMPT_TEMPLATES = load_prompts()
-                    logger.info("✅ Промпты обновлены после улучшения")
-                else:
-                    logger.info("Улучшение промптов не потребовалось")
+                logger.info("Запуск локальной нейросети (V4) для анализа тендеров...")
+                run_local_analysis()
+                logger.info("✅ Локальный анализ завершен.")
             except Exception as e:
-                logger.error(f"Ошибка при улучшении промптов: {e}")
-                logger.error(traceback.format_exc())
+                logger.error(f"Ошибка при локальном анализе: {e}")
 
             logger.info(f"Ожидание {loop_interval} секунд до следующей обработки...")
             time.sleep(loop_interval)

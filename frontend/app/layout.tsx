@@ -101,7 +101,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           ) : (
             <>
               {/* Премиальный мягкий Sidebar */}
-              <aside className="w-64 bg-sidebar text-sidebar-foreground flex flex-col justify-between p-5 shadow-sm border-r border-border shrink-0 transition-colors">
+              <aside className="w-64 bg-sidebar text-sidebar-foreground flex flex-col justify-between p-5 shadow-sm border-r border-border shrink-0 transition-colors sticky top-0 h-screen">
                 <div className="space-y-7">
                   <div className="flex items-center space-x-3 px-2 py-1">
                     <div className="h-8 w-8 rounded-xl bg-gradient-to-tr from-indigo-500 to-emerald-400 flex items-center justify-center font-black text-white shadow-md shadow-indigo-500/20 text-sm tracking-wider">
@@ -121,9 +121,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     </Link>
                     <Link href="/dashboards" className={`flex items-center space-x-3 p-3 rounded-xl transition-all duration-200 font-medium text-sm ${pathname === "/dashboards" ? "bg-accent/10 text-accent border border-accent/20" : "text-sidebar-foreground hover:bg-accent/5 hover:text-foreground"}`}>
                       <span>📊</span> <span>Дашборды</span>
-                    </Link>
-                    <Link href="/profile" className={`flex items-center space-x-3 p-3 rounded-xl transition-all duration-200 font-medium text-sm ${pathname === "/profile" ? "bg-accent/10 text-accent border border-accent/20" : "text-sidebar-foreground hover:bg-accent/5 hover:text-foreground"}`}>
-                      <span>👤</span> <span>Мой профиль</span>
                     </Link>
                     <Link href="/settings" className={`flex items-center space-x-3 p-3 rounded-xl transition-all duration-200 font-medium text-sm ${pathname === "/settings" ? "bg-accent/10 text-accent border border-accent/20" : "text-sidebar-foreground hover:bg-accent/5 hover:text-foreground"}`}>
                       <span>⚙️</span> <span>Настройки</span>

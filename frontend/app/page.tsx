@@ -44,7 +44,6 @@ export default function Home() {
       <div className="bg-gradient-to-r from-accent to-indigo-600 text-white p-8 rounded-2xl shadow-sm flex justify-between items-center">
         <div>
           <h1 className="text-3xl font-extrabold tracking-tight">Добро пожаловать!</h1>
-          <p className="mt-2 text-white/80 font-medium">Единая система мониторинга корпоративных закупок KRUZ.</p>
         </div>
         <Link href="/dashboards" className="bg-white/20 hover:bg-white/30 transition-colors border border-white/20 px-6 py-3 rounded-xl font-bold text-sm shadow-sm backdrop-blur-md flex items-center gap-2">
           <span>📊</span> Открыть дашборды
