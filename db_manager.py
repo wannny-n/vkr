@@ -78,8 +78,19 @@ def create_table_if_not_exists():
             cur.execute("CREATE INDEX IF NOT EXISTS idx_tenders_source ON tenders (source);")
             cur.execute("CREATE INDEX IF NOT EXISTS idx_tenders_sent_to_telegram ON tenders (sent_to_telegram);")
             cur.execute("CREATE INDEX IF NOT EXISTS idx_tenders_found_keywords ON tenders (found_keywords);")
+            
+            # Создаем таблицу товаров для КП
+            cur.execute("""
+            CREATE TABLE IF NOT EXISTS products (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                name TEXT UNIQUE NOT NULL,
+                unit TEXT NOT NULL,
+                price REAL NOT NULL
+            );
+            """)
+            
             conn.commit()
-            logger.info("Таблица 'tenders' создана/обновлена успешно.")
+            logger.info("Таблица 'tenders' и 'products' созданы/обновлены успешно.")
     except Exception as e:
         logger.error(f"Ошибка при создании/обновлении таблицы: {e}")
         logger.error(traceback.format_exc())

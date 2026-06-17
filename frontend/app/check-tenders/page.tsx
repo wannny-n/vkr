@@ -95,6 +95,32 @@ export default function CheckTenders() {
     setOffset(0);
   };
 
+  const generateKP = async (id: number) => {
+    try {
+      const token = localStorage.getItem("token");
+      const url = `http://localhost:8000/api/tenders/${id}/generate-kp`;
+      
+      const response = await fetch(url, {
+        method: 'GET',
+        headers: token ? { Authorization: `Bearer ${token}` } : {}
+      });
+      
+      if (!response.ok) throw new Error("Network response was not ok");
+      
+      const blob = await response.blob();
+      const downloadUrl = window.URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = downloadUrl;
+      a.download = `KP_tender_${id}.docx`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    } catch (error) {
+      console.error("Ошибка при формировании КП:", error);
+      alert("Не удалось сформировать КП.");
+    }
+  };
+
   return (
     <div className="bg-card p-8 rounded-2xl shadow-sm border border-border space-y-6 transition-colors">
       <h1 className="text-xl font-bold text-foreground">Выборка и выгрузка тендеров из БД</h1>
@@ -190,9 +216,17 @@ export default function CheckTenders() {
                   </td>
                   <td className="p-4 font-semibold text-sidebar-foreground">{t.tender_price || "По запросу"}</td>
                   <td className="p-4 text-sidebar-foreground">{t.source}</td>
-                  <td className="p-4">
+                  <td className="p-4 flex items-center gap-2">
                     {t.is_relevant ? (
-                      <span className="bg-emerald-500/10 text-emerald-500 px-2.5 py-1 rounded-md text-xs font-medium border border-emerald-500/20">✅ Целевой</span>
+                      <>
+                        <span className="bg-emerald-500/10 text-emerald-500 px-2.5 py-1 rounded-md text-xs font-medium border border-emerald-500/20">✅ Целевой</span>
+                        <button 
+                          onClick={() => generateKP(t.id)}
+                          className="bg-blue-500 text-white px-3 py-1 rounded-md text-xs font-medium hover:bg-blue-600 transition-colors shadow-sm ml-2"
+                        >
+                          Сформировать КП
+                        </button>
+                      </>
                     ) : (
                       <span className="bg-rose-500/10 text-rose-500 px-2.5 py-1 rounded-md text-xs font-medium border border-rose-500/20">❌ Пропущен</span>
                     )}

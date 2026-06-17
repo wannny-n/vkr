@@ -710,3 +710,83 @@ async def dashboard_top_keywords(current_user: dict = Depends(get_current_user))
                 kw_counter[clean] += 1
                 
     return [{"keyword": k, "count": v} for k, v in kw_counter.most_common(10)]
+
+# --- ЭНДПОИНТ ГЕНЕРАЦИИ КП ---
+from fastapi.responses import FileResponse
+from docxtpl import DocxTemplate
+import random
+import os
+
+@app.get("/api/tenders/{tender_id}/generate-kp")
+async def generate_kp(tender_id: int):
+    conn = db.connect_db()
+    if not conn:
+        raise HTTPException(status_code=500, detail="Database connection failed")
+        
+    tender = conn.execute("SELECT * FROM tenders WHERE id = ?", (tender_id,)).fetchone()
+    if not tender:
+        conn.close()
+        raise HTTPException(status_code=404, detail="Tender not found")
+        
+    products = conn.execute("SELECT * FROM products").fetchall()
+    conn.close()
+    
+    if not products:
+        raise HTTPException(status_code=500, detail="Products table is empty")
+
+    tender_text = (tender['tender_name'] + " " + (tender['ai_comment'] or "")).lower()
+    
+    # Простейший поиск подходящих товаров:
+    selected_products = []
+    for p in products:
+        p_words = set(p['name'].lower().split())
+        # Если хотя бы одно значимое слово совпадает
+        meaningful_words = {w for w in p_words if len(w) > 3}
+        if any(w in tender_text for w in meaningful_words):
+            selected_products.append(p)
+            
+    # Если ничего не нашли, берем 3 случайных для демонстрации
+    if not selected_products:
+        selected_products = random.sample(products, min(3, len(products)))
+        
+    items = []
+    total_price = 0
+    for idx, p in enumerate(selected_products):
+        qty = random.randint(1, 10)
+        total = qty * p['price']
+        total_price += total
+        items.append({
+            'name': p['name'],
+            'unit': p['unit'],
+            'quantity': qty,
+            'price': p['price'],
+            'total': total
+        })
+        
+    doc = DocxTemplate("template_kp.docx")
+    context = {
+        'date': datetime.now().strftime("%d.%m.%Y"),
+        'customer_name': tender['customer'] or "Уважаемый Заказчик",
+        'tender_name': tender['tender_name'],
+        'items': items,
+        'total_price': total_price,
+        'valid_until': (datetime.now() + timedelta(days=30)).strftime("%d.%m.%Y"),
+        'delivery_time': '30 дней'
+    }
+    
+    doc.render(context)
+    
+    # Создаем папку для КП, если она не существует
+    output_dir = "generated_kp"
+    if not os.path.exists(output_dir):
+        os.makedirs(output_dir)
+    
+    filename = f"KP_tender_{tender_id}.docx"
+    output_path = os.path.join(output_dir, filename)
+    doc.save(output_path)
+    
+    return FileResponse(
+        output_path, 
+        media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document", 
+        filename=filename
+    )

@@ -44,3 +44,5 @@ logs/
 daily_reports/
 daily_relevant_reports/
 error_screenshot_final.png
+generated_kp/
+*.zip
